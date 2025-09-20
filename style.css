@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color:aliceblue ;
+
+}
+
+.card{
+    background-color: bisque;
+    margin: 20px;
+    width: 250px;
+    height: 400px;
+    border-radius: 15px;
+    box-shadow: 15px 15px 15px;
+}
+.card2{
+    background-color: bisque;
+    margin: 20px;
+    width: 250px;
+    height: 400px;
+    border-radius: 15px;
+    box-shadow: 15px 15px 15px;
+}
+.text{
+    padding-top: 75px;
+    font-weight: 500;
+}
+.textt{
+    padding-top: 75px;
+    font-weight: 500;
+}
+.texttt{
+    padding-top: 75px;
+    font-weight: 500;
+}
+.textttt{
+    padding-top: 75px;
+    font-weight: 500;
+}
+.container3{
+    background-color: antiquewhite;
+
+}
+.content{
+    flex: 1;
+    padding: 20px;
+}
+footer{
+    background-color: aliceblue;
+    padding: 40px 80px;
+}
+.footer-content{
+    font-size: 20px;
+    font-weight: bold;
+    color: #00c2c7;
+    margin-bottom: 15px;
+    
+}
+.footer1{
+    flex: 1 1 200px;
+    margin: 10px;
+}
+.footer2{
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+.footer3{
+    list-style: none;
+    padding: 0;
+}
+.footer4{
+    margin: 8px 0;    
+}
+.footer5{
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.social-icons{
+    margin-right: 10px;
+    font-size: 18px;
+    color: #ccc;
+    text-decoration: none;
+}
+.container5{
+    background-color: antiquewhite;
+}
+.hero-text{
+    font-size: 900px;
+  font-family: "Alan Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.container6{
+    background-color: rgb(46, 47, 106);
+    color: aliceblue;
+}
+
+
+
